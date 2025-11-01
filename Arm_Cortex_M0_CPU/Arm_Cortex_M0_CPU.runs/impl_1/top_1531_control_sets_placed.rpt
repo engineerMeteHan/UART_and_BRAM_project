@@ -1,0 +1,69 @@
+Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2016.1 (win64) Build 1538259 Fri Apr  8 15:45:27 MDT 2016
+| Date         : Sat Nov 01 21:51:02 2025
+| Host         : DESKTOP-IN3QT5L running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_1531_control_sets_placed.rpt
+| Design       : top_1531
+| Device       : xc7a100t
+-------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    16 |
+| Unused register locations in slices containing registers |    45 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              19 |           13 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |               9 |            2 |
+| Yes          | No                    | No                     |              61 |           27 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              50 |           15 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++----------------+-------------------------------------+------------------------------------+------------------+----------------+
+|  Clock Signal  |            Enable Signal            |          Set/Reset Signal          | Slice Load Count | Bel Load Count |
++----------------+-------------------------------------+------------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG | uart_tx_ins/interrupt_reg_0         |                                    |                1 |              1 |
+|  clk_IBUF_BUFG | uart_tx_ins/tx_o_i_1_n_0            |                                    |                1 |              1 |
+|  clk_IBUF_BUFG | uart_tx_ins/checksum_reg[0]         | uart_tx_ins/checksum_reg[0]_0      |                2 |              8 |
+|  clk_IBUF_BUFG | uart_tx_ins/databuffer_sig_reg[26]  |                                    |                4 |              8 |
+|  clk_IBUF_BUFG | uart_tx_ins/databuffer_sig_reg[5]   |                                    |                4 |              8 |
+|  clk_IBUF_BUFG | uart_tx_ins/databuffer_sig_reg[8]_0 | uart_tx_ins/databuffer_sig_reg[8]  |                3 |              8 |
+|  clk_IBUF_BUFG | uart_tx_ins/shreg[7]_i_1_n_0        |                                    |                2 |              8 |
+|  clk_IBUF_BUFG | din_i[7]_i_1_n_0                    |                                    |                5 |              8 |
+|  clk_IBUF_BUFG | dina[7]_i_1_n_0                     |                                    |                3 |              8 |
+|  clk_IBUF_BUFG | state_reg_n_0_[1]                   |                                    |                3 |              8 |
+|  clk_IBUF_BUFG |                                     | uart_rx_ins/bittimer[9]_i_1__0_n_0 |                2 |              9 |
+|  clk_IBUF_BUFG | uart_tx_ins/bittimer[10]_i_2_n_0    | uart_tx_ins/bittimer[10]_i_1_n_0   |                3 |             10 |
+|  clk_IBUF_BUFG | uart_rx_ins/shreg                   |                                    |                4 |             11 |
+|  clk_IBUF_BUFG | uart_tx_ins/databuffer_sig_reg[32]  | uart_tx_ins/databuffer_sig_reg[45] |                4 |             11 |
+|  clk_IBUF_BUFG | uart_tx_ins/databuffer_sig_reg[32]  | uart_tx_ins/databuffer_sig_reg[16] |                3 |             13 |
+|  clk_IBUF_BUFG |                                     |                                    |               13 |             19 |
++----------------+-------------------------------------+------------------------------------+------------------+----------------+
+
+

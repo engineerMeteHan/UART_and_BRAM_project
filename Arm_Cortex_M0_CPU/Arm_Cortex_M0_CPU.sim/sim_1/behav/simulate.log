@@ -1,0 +1,8 @@
+Vivado Simulator 2016.1
+Time resolution is 1 ps
+Failure: SIM DONE
+Time: 4572400 ns  Iteration: 0  Process: /tb_1531/P_STIMULI  File: D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sim_1/new/tb_1531.vhd
+$finish called at time : 4572400 ns : File "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sim_1/new/tb_1531.vhd" Line 135
+Failure: SIM DONE
+Time: 4572400 ns  Iteration: 0  Process: /tb_1531/P_STIMULI  File: D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sim_1/new/tb_1531.vhd
+$finish called at time : 4572400 ns : File "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sim_1/new/tb_1531.vhd" Line 135

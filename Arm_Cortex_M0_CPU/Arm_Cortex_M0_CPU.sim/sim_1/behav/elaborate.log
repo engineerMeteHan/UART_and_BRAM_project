@@ -1,0 +1,22 @@
+Vivado Simulator 2016.1
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/Vivado/2016.1/bin/unwrapped/win64.o/xelab.exe -wto 2eb0b2d390d4466a848e33a7174f7ed6 --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_1531_behav xil_defaultlib.tb_1531 -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling package xil_defaultlib.ram_pkg
+Compiling package std.textio
+Compiling architecture behavioral of entity xil_defaultlib.uart_rx [uart_rx_default]
+Compiling architecture behavioral of entity xil_defaultlib.block_ram [\block_ram(ram_width=8,ram_depth...]
+Compiling architecture behavioral of entity xil_defaultlib.uart_tx [uart_tx_default]
+Compiling architecture behavioral of entity xil_defaultlib.top_1531 [\top_1531(1,11)\]
+Compiling architecture behavioral of entity xil_defaultlib.tb_1531
+Built simulation snapshot tb_1531_behav

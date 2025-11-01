@@ -1,0 +1,10 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Mehmet_Burak_Aykenar/UART/HDL_Inference_RAM/HDL_Inference_RAM.srcs/sources_1/new/block_ram.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity block_ram
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Mehmet_Burak_Aykenar/UART/UART_RX/UART_RX.srcs/sources_1/new/uart_rx.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity uart_rx
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Mehmet_Burak_Aykenar/UART/UART_TX/UART_TX.srcs/sources_1/new/uart_tx.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity uart_tx
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sources_1/new/top_1531.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity top_1531
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/TECHNICAL/Embedded_Systems/HARDWARE/FPGA/fpga-bootcamp/VHDL/Basic Projects/Basic VHDL Codes/fpga-from-zero/Arrow Oryx Arm CortexM0 CPU/Arm_Cortex_M0_CPU/Arm_Cortex_M0_CPU.srcs/sim_1/new/tb_1531.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity tb_1531
